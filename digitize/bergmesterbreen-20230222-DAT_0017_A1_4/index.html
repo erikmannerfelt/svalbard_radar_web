@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--<title>Svalbard radar interpretation experiment</title>-->
+    
+    
+    
+
+    <link rel="stylesheet" href="../../static/style.css">
+
+		<link rel="icon" type="image/svg+xml" href="../../static/favicon.svg">
+		
+    <link rel="stylesheet" href="../../static/plugins/node_modules/leaflet/dist/leaflet.css">
+    <link rel="stylesheet" href="../../static/plugins/node_modules/leaflet-draw/dist/leaflet.draw.css">
+
+    <meta name="radarkey" content="bergmesterbreen-20230222-DAT_0017_A1_4">
+    <script id="radar-meta" type="application/json">{"radar_key": "bergmesterbreen-20230222-DAT_0017_A1_4", "width": 587, "height": 1994, "thumbnail": "../../static/radargrams/bergmesterbreen/20230222/DAT_0017_A1_4/thumbnail.jpg", "length": 387.6424584169716, "length_km_rounded": 0.4, "max_depth": 249.25, "max_time": 2967.21, "antenna": "100 MHz unshielded=7", "depth_resolution_m": 0.125, "trace_resolution_s": 0.2, "interval_indicators": [[0, 126], [135, 552], [552, 586]], "average_speed": 2.63, "bounds": {"minlat": 78.07639167318366, "maxlat": 78.07710333985119, "minlon": 16.926620001063757, "maxlon": 16.94307500107376}, "track": [{"type": "Feature", "geometry": {"type": "LineString", "coordinates": [[16.94307500107376, 78.07649667318364], [16.94264266774953, 78.07655200651521], [16.942299001061592, 78.07655533985694], [16.94202000105504, 78.07654500652511], [16.9417953343645, 78.07653433985973], [16.941529001050306, 78.07652033985349], [16.94132500107281, 78.07650833984363], [16.94103833440265, 78.07648333984368], [16.940725667714492, 78.07645133985174], [16.940461667742326, 78.07639167318366]]}, "properties": {"i": 0, "n_traces": 126, "length": 67.0}}, {"type": "Feature", "geometry": {"type": "LineString", "coordinates": [[16.941370001072844, 78.07689833984354], [16.94092400107065, 78.0769066731903], [16.94059166774242, 78.07691667318349], [16.94031200109348, 78.07693300652075], [16.94004166776575, 78.07694833985728], [16.939778334401982, 78.07695833984349], [16.939520834425362, 78.07696583985754], [16.939291667753352, 78.07697233985215], [16.939020667756854, 78.07697867319622], [16.93873500107143, 78.0769866731835], [16.93847700108573, 78.07699133986029], [16.93822366773909, 78.07699467318831], [16.937920334408457, 78.0769993398568], [16.937661334412315, 78.07700400651954], [16.937384001076612, 78.0770093398565], [16.93715833440056, 78.07701500651349], [16.936931112186237, 78.07701889540934], [16.936660001090576, 78.07702467319776], [16.93640833440016, 78.0770283398435], [16.936135001079112, 78.07703367319326], [16.935842334412282, 78.07703967318989], [16.93554233440438, 78.07704567318983], [16.935198334416654, 78.07705056208148], [16.934961667739373, 78.0770550065135], [16.934716001078453, 78.07705967319148], [16.934430334409665, 78.07706567318573], [16.93410600107645, 78.0770746731882], [16.933808001077626, 78.07708133985679], [16.933495556631673, 78.07708778430334], [16.933200667741882, 78.0770936731843], [16.932915001068263, 78.07709667318352], [16.932674334406066, 78.07709900652472], [16.932396667737983, 78.0771000065135], [16.932105667731875, 78.0771016731909], [16.931775001067646, 78.07710333984353], [16.931457001067532, 78.07710333985119], [16.93116666773732, 78.07710333984353], [16.930843334403182, 78.07710167318918], [16.930553667733026, 78.07710167319043], [16.930224334396865, 78.07710000652168], [16.929953667729002, 78.07709867318549], [16.929662334396575, 78.07709667319436], [16.929370667725514, 78.07709200652307], [16.92909833439619, 78.07708833984351], [16.928820667720995, 78.07708300652753], [16.92854625105911, 78.07707792318791], [16.92828266772224, 78.07707400651988], [16.928248334395725, 78.07707333984352]]}, "properties": {"i": 1, "n_traces": 417, "length": 304.26}}, {"type": "Feature", "geometry": {"type": "LineString", "coordinates": [[16.92732666773523, 78.07709000651354], [16.926925001058255, 78.07707967318709], [16.926620001063757, 78.07707533985317]]}, "properties": {"i": 2, "n_traces": 34, "length": 16.39}}], "tiles": [{"filepaths": {"abslog": "../../static/radargrams/bergmesterbreen/20230222/DAT_0017_A1_4/tiles/abslog/tile_00000_00000.webp", "classic": "../../static/radargrams/bergmesterbreen/20230222/DAT_0017_A1_4/tiles/classic/tile_00000_00000.webp"}, "minx": 0, "maxx": 587, "miny": 994, "maxy": 1994}, {"filepaths": {"abslog": "../../static/radargrams/bergmesterbreen/20230222/DAT_0017_A1_4/tiles/abslog/tile_01000_00000.webp", "classic": "../../static/radargrams/bergmesterbreen/20230222/DAT_0017_A1_4/tiles/classic/tile_01000_00000.webp"}, "minx": 0, "maxx": 587, "miny": 0, "maxy": 994}], "xscale": 3, "n_total_submissions": 10, "n_required_submission": 9, "is_finished": true, "n_submitted_by_user": 0}</script>
+    <title>Digitizing "bergmesterbreen-20230222-DAT_0017_A1_4" - The Svalbard radar interpretation experiment</title>
+
+</head>
+<body>
+	
+    <div class="header">
+        <a class="home-link" href="../../" id="home-button">Home</a>
+        <h1 class="header-title">The Svalbard radar interpretation experiment</h1>
+
+        <a href="../../howto/" class="index-instructions-link">Please read the instructions before starting!</a>
+    </div>
+    <h1>Digitizing "bergmesterbreen-20230222-DAT_0017_A1_4"</h1>
+    <div class="digitize-widgets-container">
+        <div class="digitize-widgets-item" style="max-width: 80 vw;flex: 1 1 auto;">
+            <div style="display: flex; flex-wrap: wrap; flex-direction: rows; width: 100%;">
+                <div class="digitize-widget-card" style="min-width: 50%;">
+                    <h3 style="margin-top: 5px;">Load / save</h3>
+                    <button id="save-button" class="button">Save progress</button>
+                    <p>Load data: </p>
+                    <input type="file" id="load-button" accept=".json,application/json" style="max-width: 99%;">
+
+                </div>
+                <div class="digitize-widget-card">
+                    <h3 style="margin-top: 5px; margin-bottom: 5px;">Difficulty rating</h2>
+                    <form class="digitize-difficulty" id="digitize-difficulty-form">
+                        <p>How difficult was this radargram to interpret?</p>
+                        <label>
+                            <input type="radio" name="digitize-difficulty-choice" value="easy">
+                            Easy
+                        </label><br>
+                        <label>
+                            <input type="radio" name="digitize-difficulty-choice" value="medium">
+                            Medium
+                        </label><br>
+                        <label>
+                            <input type="radio" name="digitize-difficulty-choice" value="hard">
+                            Hard
+                        </label><br>
+                    </form>
+                </div>
+            </div>
+            <div class="digitize-widget-card" style="width: 100%;" id="response-text-div">
+                <h3 style="margin-top: 5px;">Message box</h3>
+                <p id="response-text"></p>
+            </div>
+        </div>
+        <!-- <button id="load-button">Load data</button> -->
+        <div class="digitize-widget-card">
+            <table>
+                <tr><th>Antenna</th><td>100 MHz unshielded=7</td></tr>
+                <tr><th>Width (traces)</th><td>587</td></tr>
+                <tr><th>Height (samples)</th><td>1994</td></tr>
+                <tr><th>Track length</th><td>0.4 km</td></tr>
+                <tr><th>Max TWT</th><td>2967.21 ns</td></tr>
+                <tr><th>Max depth</th><td>249.25 m</td></tr>
+                <tr><th>Vertical resolution</th><td>0.125 m</td></tr>
+                <tr><th>Horizontal resolution</th><td>0.2 s</td></tr>
+                <tr><th>Average speed</th><td>2.63 m/s</td> </tr>
+            </table>
+        </div>
+
+        <div class="digitize-widget-card" style="min-height: 300px; max-width: 80vw; position: relative;">
+            <div id="overview-map"></div>
+            <p style="position: absolute; z-index: 1000; user-select: none; -webkit-user-select: none; pointer-events: none; font-size: 10pt; top: 5px; right: 15px;">Note: Map may be outdated.</p>
+        </div>
+
+    </div>
+
+    <div class="digitize-widgets-container">
+        <div class="digitize-widgets-item">
+        <!--
+            <div class="digitize-display-options-container" style="width: 100%;">
+        -->
+            <div class="digitize-widget-card" style="max-width: 150px;">
+                <p style="margin-top: 0px;">GPR display options</p>
+                <button id="display-abslog" class="button" style="margin-bottom: 5px;">Absolute</button>
+                <button id="display-classic" class="button">Classic</button>
+            </div>
+        </div>
+        <!--
+        </div>
+        -->
+        <div class="digitize-widget-card">
+            <form id="interp-class-select" style="width: 100%;"></form>
+        </div>
+        <div class="digitize-widget-card">
+            <form id="comment-form" onSubmit="return false;" style="width: 100%; display: flex; flex-direction: column;">
+                <label for="comment">Comment (registered when submitted)</label>
+                <textarea id="user-comment" name="comment" rows=6></textarea>
+            </form>
+        </div>
+    </div>
+
+    <div class="digitize-widget-card">
+        <div id="map"></div>
+    </div>
+
+    <script src="../../static/plugins/node_modules/leaflet/dist/leaflet.js"></script>
+    <script src="../../static/plugins/node_modules/leaflet-draw/dist/leaflet.draw.js"></script>
+    <script src="../../static/plugins/node_modules/leaflet-polylinedecorator/dist/leaflet.polylineDecorator.js"></script>
+    <script src="../../static/digitize.js"></script>
+
+</body>

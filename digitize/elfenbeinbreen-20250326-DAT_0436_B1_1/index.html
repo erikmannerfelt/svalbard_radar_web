@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--<title>Svalbard radar interpretation experiment</title>-->
+    
+    
+    
+
+    <link rel="stylesheet" href="../../static/style.css">
+
+		<link rel="icon" type="image/svg+xml" href="../../static/favicon.svg">
+		
+    <link rel="stylesheet" href="../../static/plugins/node_modules/leaflet/dist/leaflet.css">
+    <link rel="stylesheet" href="../../static/plugins/node_modules/leaflet-draw/dist/leaflet.draw.css">
+
+    <meta name="radarkey" content="elfenbeinbreen-20250326-DAT_0436_B1_1">
+    <script id="radar-meta" type="application/json">{"radar_key": "elfenbeinbreen-20250326-DAT_0436_B1_1", "width": 5313, "height": 1989, "thumbnail": "../../static/radargrams/elfenbeinbreen/20250326/DAT_0436_B1_1/thumbnail.jpg", "length": 2208.607245741264, "length_km_rounded": 2.2, "max_depth": 176.58, "max_time": 2102.19, "antenna": "100 MHz RTA=13", "depth_resolution_m": 0.089, "trace_resolution_s": 0.1, "interval_indicators": [[0, 5312]], "average_speed": 1.77, "bounds": {"minlat": 78.14078167316005, "maxlat": 78.15703950649036, "minlon": 18.084246668305205, "maxlon": 18.138575334928504}, "track": [{"type": "Feature", "geometry": {"type": "LineString", "coordinates": [[18.138575334928504, 78.15703950649036], [18.138280001411566, 78.15695614685603], [18.138021834922277, 78.15688000648883], [18.137754334962615, 78.15679667315402], [18.137483668246652, 78.15671333982269], [18.137203334986065, 78.15663167315526], [18.13692900146196, 78.1565520064992], [18.13664000165584, 78.15646833981529], [18.136354334918654, 78.15638333982216], [18.136063501597466, 78.15629717315846], [18.13578166832551, 78.15621000648535], [18.135529816242197, 78.15612852501954], [18.135268834963952, 78.15604200648689], [18.13495900161089, 78.1559486731546], [18.134670001655078, 78.15586000648548], [18.134399850076697, 78.15578243073001], [18.13408200162496, 78.15569683982059], [18.13379222381264, 78.1556155620471], [18.133496137770724, 78.15552849135116], [18.133210001654522, 78.15544333981562], [18.132944334762783, 78.15535883983], [18.132679334929943, 78.15527000649014], [18.13245518676769, 78.15519056204576], [18.132221501631335, 78.15510683981728], [18.13196166825809, 78.15501917315515], [18.131686834921762, 78.15493158982372], [18.13142166824211, 78.15485333982556], [18.131139334957616, 78.15477150648476], [18.130837541153902, 78.15468373666086], [18.130543334940267, 78.1546036731557], [18.130232720660857, 78.1545223749302], [18.129938668252134, 78.15444550649084], [18.12965166822565, 78.15437333982877], [18.129361001603716, 78.15429633982417], [18.12903250157488, 78.1542150064929], [18.128709418261426, 78.15413683982455], [18.12841212277898, 78.15405758225306], [18.12813966828683, 78.15397683981811], [18.12792050135202, 78.15389450650342], [18.127711971283926, 78.15381076406848], [18.127502501573133, 78.15372500649018], [18.12732500142149, 78.15364963612494], [18.12713500157496, 78.1535691731553], [18.126919698575666, 78.15348030951654], [18.12671733496349, 78.15339317315761], [18.126502668251465, 78.15331033982194], [18.126277334935388, 78.15322400649086], [18.12603926086245, 78.15313519167233], [18.12583766824809, 78.15305467315807], [18.1256112135236, 78.15296318831777], [18.12537389048529, 78.15286833982603], [18.125148834863275, 78.15277808982296], [18.12492333498129, 78.15268500648648], [18.124686334911242, 78.15260167315915], [18.124437001605664, 78.1525186731594], [18.12416983492117, 78.15243383982315], [18.123898334936356, 78.15235033981986], [18.123625334927155, 78.15226967316032], [18.12335333490012, 78.1521916731583], [18.123064667989485, 78.1521140065142], [18.12276833493725, 78.1520353398265], [18.12248300157442, 78.15195600649076], [18.12219658053004, 78.15188491877595], [18.121921501580776, 78.15180450649136], [18.12165233491596, 78.15172333982349], [18.12137000162376, 78.15164167315591], [18.12108250156117, 78.15156250649333], [18.120840152882746, 78.15148833983658], [18.12057966826598, 78.15140700649057], [18.12029716825583, 78.15132550649078], [18.11998075158583, 78.15124475649506], [18.119687834914753, 78.1511655064911], [18.11940777914727, 78.15109000651135], [18.11913066829155, 78.15101167315586], [18.118832334935817, 78.15092633982448], [18.11854300157132, 78.15084500649046], [18.118256501619967, 78.15076333982213], [18.11799047771809, 78.15068516522867], [18.117710834891778, 78.15060667315898], [18.117442668244944, 78.15053050649243], [18.11716277910482, 78.15045008587448], [18.116869001571352, 78.15036667315908], [18.116590501616187, 78.15029150648652], [18.116305001577242, 78.15021278426906], [18.11603966825372, 78.15013333982371], [18.115762001599226, 78.15005033982699], [18.115463001599107, 78.14996800649301], [18.1151608349089, 78.1498825064928], [18.114871668317374, 78.14980167315736], [18.114583031876577, 78.14972455194871], [18.114303918027527, 78.14964558983897], [18.11401516825891, 78.14956217316048], [18.11372863798184, 78.14947637012293], [18.11347066826303, 78.14940033982707], [18.11319333490475, 78.14932500649418], [18.112885456169167, 78.14924379437089], [18.112608168252226, 78.14915717316163], [18.11234633492754, 78.14907500649298], [18.112047728815487, 78.14898773377087], [18.111780742352867, 78.14891130278649], [18.11148181955171, 78.14882758226626], [18.111174334906337, 78.14874400649478], [18.110891668315805, 78.14866167315766], [18.110618334915763, 78.14858033982192], [18.110297038614608, 78.14849167315666], [18.110015001645465, 78.14841333981776], [18.10971866825742, 78.14832900649198], [18.109421826829312, 78.1482415938071], [18.10910433493072, 78.14815933982648], [18.10875266825881, 78.14808733982922], [18.108403001571315, 78.14801200649303], [18.108048001620418, 78.14793733982383], [18.107678948901714, 78.14786711176623], [18.107299334908337, 78.14779567316327], [18.10694933490885, 78.14771933982674], [18.106590001587662, 78.14763697619202], [18.106234918100572, 78.14754575650491], [18.105908334973865, 78.14745167315805], [18.105609668126426, 78.14735133982965], [18.10527666831361, 78.1472516731581], [18.104926334925786, 78.14716533982434], [18.10455166831333, 78.14707167315817], [18.104176668267897, 78.14697778426917], [18.103790304591104, 78.14689000649507], [18.103430001578065, 78.14679917315856], [18.103083940796402, 78.14670940044596], [18.102756668263176, 78.14662130278721], [18.10244342245598, 78.14653211176953], [18.102119816434204, 78.14643833982646], [18.10180833491567, 78.14634533982664], [18.101482334921986, 78.14625400649079], [18.101142223627125, 78.14616572079795], [18.100786668311844, 78.14607667315846], [18.10045500138496, 78.14598572079326], [18.100148501593683, 78.1458905064904], [18.09989579088384, 78.145800006502], [18.099616668270748, 78.14570567316093], [18.099315834922226, 78.14560750649233], [18.09899833497113, 78.14550833981863], [18.098698096650104, 78.14541572079004], [18.098386668250868, 78.14531583982752], [18.098055834955442, 78.14521567315403], [18.097712334934787, 78.14511567315729], [18.097378334941904, 78.14502433982514], [18.097040001640348, 78.14492167315882], [18.09666833493694, 78.14481833982165], [18.096288811078356, 78.14472508586067], [18.09593050161924, 78.1446371731579], [18.09557066824543, 78.1445453398277], [18.09526500158723, 78.14445933982265], [18.094965001593092, 78.14436889537916], [18.094640001592825, 78.14427467316074], [18.094301168286993, 78.1441805064878], [18.09397651673954, 78.14408849134426], [18.09366166825515, 78.14399133982468], [18.093340168284325, 78.14389783982377], [18.09301483495019, 78.1438038398268], [18.092693948879614, 78.1437107959725], [18.09240533491857, 78.14361967316239], [18.092110334914477, 78.14352367316319], [18.0917976682658, 78.14343067315787], [18.091481668308134, 78.14334000648928], [18.091118501593744, 78.14324133982369], [18.09078285856267, 78.1431469112641], [18.090435334938515, 78.14304567315781], [18.090143334967607, 78.1429550064894], [18.089845001584568, 78.14285300649303], [18.089551668244116, 78.1427616731633], [18.089263668260067, 78.1426656731625], [18.088972064957563, 78.14257238745317], [18.08869633490788, 78.14248400649548], [18.0883890490464, 78.14239214936214], [18.088083668252345, 78.14230483982507], [18.08776465052139, 78.14221816440491], [18.087441001581013, 78.14212867316202], [18.087111001584248, 78.14203683982564], [18.086766516751513, 78.14193985497788], [18.086424168121436, 78.14184750650094], [18.08612933493225, 78.14174967315557], [18.085884168288086, 78.14164517315467], [18.085611062213943, 78.14153515800564], [18.085349334947768, 78.141424006489], [18.085108031897654, 78.14131015800521], [18.084924001595486, 78.14120833982344], [18.08473121362504, 78.1410954610418], [18.084581001614907, 78.14097833982248], [18.08437366829768, 78.14082833982627], [18.084246668305205, 78.14078167316005]]}, "properties": {"i": 0, "n_traces": 5312, "length": 2208.61}}], "tiles": [{"filepaths": {"abslog": "../../static/radargrams/elfenbeinbreen/20250326/DAT_0436_B1_1/tiles/abslog/tile_00000_00000.webp", "classic": "../../static/radargrams/elfenbeinbreen/20250326/DAT_0436_B1_1/tiles/classic/tile_00000_00000.webp"}, "minx": 0, "maxx": 1000, "miny": 989, "maxy": 1989}, {"filepaths": {"abslog": "../../static/radargrams/elfenbeinbreen/20250326/DAT_0436_B1_1/tiles/abslog/tile_01000_00000.webp", "classic": "../../static/radargrams/elfenbeinbreen/20250326/DAT_0436_B1_1/tiles/classic/tile_01000_00000.webp"}, "minx": 0, "maxx": 1000, "miny": 0, "maxy": 989}, {"filepaths": {"abslog": "../../static/radargrams/elfenbeinbreen/20250326/DAT_0436_B1_1/tiles/abslog/tile_00000_01000.webp", "classic": "../../static/radargrams/elfenbeinbreen/20250326/DAT_0436_B1_1/tiles/classic/tile_00000_01000.webp"}, "minx": 1000, "maxx": 2000, "miny": 989, "maxy": 1989}, {"filepaths": {"abslog": "../../static/radargrams/elfenbeinbreen/20250326/DAT_0436_B1_1/tiles/abslog/tile_01000_01000.webp", "classic": "../../static/radargrams/elfenbeinbreen/20250326/DAT_0436_B1_1/tiles/classic/tile_01000_01000.webp"}, "minx": 1000, "maxx": 2000, "miny": 0, "maxy": 989}, {"filepaths": {"abslog": "../../static/radargrams/elfenbeinbreen/20250326/DAT_0436_B1_1/tiles/abslog/tile_00000_02000.webp", "classic": "../../static/radargrams/elfenbeinbreen/20250326/DAT_0436_B1_1/tiles/classic/tile_00000_02000.webp"}, "minx": 2000, "maxx": 3000, "miny": 989, "maxy": 1989}, {"filepaths": {"abslog": "../../static/radargrams/elfenbeinbreen/20250326/DAT_0436_B1_1/tiles/abslog/tile_01000_02000.webp", "classic": "../../static/radargrams/elfenbeinbreen/20250326/DAT_0436_B1_1/tiles/classic/tile_01000_02000.webp"}, "minx": 2000, "maxx": 3000, "miny": 0, "maxy": 989}, {"filepaths": {"abslog": "../../static/radargrams/elfenbeinbreen/20250326/DAT_0436_B1_1/tiles/abslog/tile_00000_03000.webp", "classic": "../../static/radargrams/elfenbeinbreen/20250326/DAT_0436_B1_1/tiles/classic/tile_00000_03000.webp"}, "minx": 3000, "maxx": 4000, "miny": 989, "maxy": 1989}, {"filepaths": {"abslog": "../../static/radargrams/elfenbeinbreen/20250326/DAT_0436_B1_1/tiles/abslog/tile_01000_03000.webp", "classic": "../../static/radargrams/elfenbeinbreen/20250326/DAT_0436_B1_1/tiles/classic/tile_01000_03000.webp"}, "minx": 3000, "maxx": 4000, "miny": 0, "maxy": 989}, {"filepaths": {"abslog": "../../static/radargrams/elfenbeinbreen/20250326/DAT_0436_B1_1/tiles/abslog/tile_00000_04000.webp", "classic": "../../static/radargrams/elfenbeinbreen/20250326/DAT_0436_B1_1/tiles/classic/tile_00000_04000.webp"}, "minx": 4000, "maxx": 5000, "miny": 989, "maxy": 1989}, {"filepaths": {"abslog": "../../static/radargrams/elfenbeinbreen/20250326/DAT_0436_B1_1/tiles/abslog/tile_01000_04000.webp", "classic": "../../static/radargrams/elfenbeinbreen/20250326/DAT_0436_B1_1/tiles/classic/tile_01000_04000.webp"}, "minx": 4000, "maxx": 5000, "miny": 0, "maxy": 989}, {"filepaths": {"abslog": "../../static/radargrams/elfenbeinbreen/20250326/DAT_0436_B1_1/tiles/abslog/tile_00000_05000.webp", "classic": "../../static/radargrams/elfenbeinbreen/20250326/DAT_0436_B1_1/tiles/classic/tile_00000_05000.webp"}, "minx": 5000, "maxx": 5313, "miny": 989, "maxy": 1989}, {"filepaths": {"abslog": "../../static/radargrams/elfenbeinbreen/20250326/DAT_0436_B1_1/tiles/abslog/tile_01000_05000.webp", "classic": "../../static/radargrams/elfenbeinbreen/20250326/DAT_0436_B1_1/tiles/classic/tile_01000_05000.webp"}, "minx": 5000, "maxx": 5313, "miny": 0, "maxy": 989}], "xscale": 1.0, "n_total_submissions": 11, "n_required_submission": 9, "is_finished": true, "n_submitted_by_user": 0}</script>
+    <title>Digitizing "elfenbeinbreen-20250326-DAT_0436_B1_1" - The Svalbard radar interpretation experiment</title>
+
+</head>
+<body>
+	
+    <div class="header">
+        <a class="home-link" href="../../" id="home-button">Home</a>
+        <h1 class="header-title">The Svalbard radar interpretation experiment</h1>
+
+        <a href="../../howto/" class="index-instructions-link">Please read the instructions before starting!</a>
+    </div>
+    <h1>Digitizing "elfenbeinbreen-20250326-DAT_0436_B1_1"</h1>
+    <div class="digitize-widgets-container">
+        <div class="digitize-widgets-item" style="max-width: 80 vw;flex: 1 1 auto;">
+            <div style="display: flex; flex-wrap: wrap; flex-direction: rows; width: 100%;">
+                <div class="digitize-widget-card" style="min-width: 50%;">
+                    <h3 style="margin-top: 5px;">Load / save</h3>
+                    <button id="save-button" class="button">Save progress</button>
+                    <p>Load data: </p>
+                    <input type="file" id="load-button" accept=".json,application/json" style="max-width: 99%;">
+
+                </div>
+                <div class="digitize-widget-card">
+                    <h3 style="margin-top: 5px; margin-bottom: 5px;">Difficulty rating</h2>
+                    <form class="digitize-difficulty" id="digitize-difficulty-form">
+                        <p>How difficult was this radargram to interpret?</p>
+                        <label>
+                            <input type="radio" name="digitize-difficulty-choice" value="easy">
+                            Easy
+                        </label><br>
+                        <label>
+                            <input type="radio" name="digitize-difficulty-choice" value="medium">
+                            Medium
+                        </label><br>
+                        <label>
+                            <input type="radio" name="digitize-difficulty-choice" value="hard">
+                            Hard
+                        </label><br>
+                    </form>
+                </div>
+            </div>
+            <div class="digitize-widget-card" style="width: 100%;" id="response-text-div">
+                <h3 style="margin-top: 5px;">Message box</h3>
+                <p id="response-text"></p>
+            </div>
+        </div>
+        <!-- <button id="load-button">Load data</button> -->
+        <div class="digitize-widget-card">
+            <table>
+                <tr><th>Antenna</th><td>100 MHz RTA=13</td></tr>
+                <tr><th>Width (traces)</th><td>5313</td></tr>
+                <tr><th>Height (samples)</th><td>1989</td></tr>
+                <tr><th>Track length</th><td>2.2 km</td></tr>
+                <tr><th>Max TWT</th><td>2102.19 ns</td></tr>
+                <tr><th>Max depth</th><td>176.58 m</td></tr>
+                <tr><th>Vertical resolution</th><td>0.089 m</td></tr>
+                <tr><th>Horizontal resolution</th><td>0.1 s</td></tr>
+                <tr><th>Average speed</th><td>1.77 m/s</td> </tr>
+            </table>
+        </div>
+
+        <div class="digitize-widget-card" style="min-height: 300px; max-width: 80vw; position: relative;">
+            <div id="overview-map"></div>
+            <p style="position: absolute; z-index: 1000; user-select: none; -webkit-user-select: none; pointer-events: none; font-size: 10pt; top: 5px; right: 15px;">Note: Map may be outdated.</p>
+        </div>
+
+    </div>
+
+    <div class="digitize-widgets-container">
+        <div class="digitize-widgets-item">
+        <!--
+            <div class="digitize-display-options-container" style="width: 100%;">
+        -->
+            <div class="digitize-widget-card" style="max-width: 150px;">
+                <p style="margin-top: 0px;">GPR display options</p>
+                <button id="display-abslog" class="button" style="margin-bottom: 5px;">Absolute</button>
+                <button id="display-classic" class="button">Classic</button>
+            </div>
+        </div>
+        <!--
+        </div>
+        -->
+        <div class="digitize-widget-card">
+            <form id="interp-class-select" style="width: 100%;"></form>
+        </div>
+        <div class="digitize-widget-card">
+            <form id="comment-form" onSubmit="return false;" style="width: 100%; display: flex; flex-direction: column;">
+                <label for="comment">Comment (registered when submitted)</label>
+                <textarea id="user-comment" name="comment" rows=6></textarea>
+            </form>
+        </div>
+    </div>
+
+    <div class="digitize-widget-card">
+        <div id="map"></div>
+    </div>
+
+    <script src="../../static/plugins/node_modules/leaflet/dist/leaflet.js"></script>
+    <script src="../../static/plugins/node_modules/leaflet-draw/dist/leaflet.draw.js"></script>
+    <script src="../../static/plugins/node_modules/leaflet-polylinedecorator/dist/leaflet.polylineDecorator.js"></script>
+    <script src="../../static/digitize.js"></script>
+
+</body>

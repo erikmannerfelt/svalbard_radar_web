@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--<title>Svalbard radar interpretation experiment</title>-->
+    
+    
+    
+
+    <link rel="stylesheet" href="../../static/style.css">
+
+		<link rel="icon" type="image/svg+xml" href="../../static/favicon.svg">
+		
+    <link rel="stylesheet" href="../../static/plugins/node_modules/leaflet/dist/leaflet.css">
+    <link rel="stylesheet" href="../../static/plugins/node_modules/leaflet-draw/dist/leaflet.draw.css">
+
+    <meta name="radarkey" content="dronbreen-20250326-DAT_0051_A1_1">
+    <script id="radar-meta" type="application/json">{"radar_key": "dronbreen-20250326-DAT_0051_A1_1", "width": 425, "height": 880, "thumbnail": "../../static/radargrams/dronbreen/20250326/DAT_0051_A1_1/thumbnail.jpg", "length": 364.65825688679354, "length_km_rounded": 0.4, "max_depth": 155.29, "max_time": 1848.7, "antenna": "25 MHz RTA=11", "depth_resolution_m": 0.177, "trace_resolution_s": 0.2, "interval_indicators": [[0, 25], [25, 424]], "average_speed": 4.64, "bounds": {"minlat": 78.11652000650284, "maxlat": 78.11977667317191, "minlon": 16.7879033343208, "maxlon": 16.788790000991455}, "track": [{"type": "Feature", "geometry": {"type": "LineString", "coordinates": [[16.78876333432144, 78.11977500650194], [16.788790000991455, 78.11977667317191]]}, "properties": {"i": 0, "n_traces": 25, "length": 0.64}}, {"type": "Feature", "geometry": {"type": "LineString", "coordinates": [[16.7886983343214, 78.11977000650192], [16.788625417641544, 78.11969083983227], [16.788573334321327, 78.11963500650197], [16.788542223191445, 78.11957722872441], [16.788527223210256, 78.1195133398387], [16.78851300098636, 78.11945933983803], [16.78849700098635, 78.11940067316607], [16.78848700098581, 78.11934900650405], [16.788475667653536, 78.11929533983411], [16.78845966765322, 78.11924800650216], [16.788441667661235, 78.11920000650208], [16.7884156675849, 78.11915000650498], [16.788389000969744, 78.11910000650438], [16.788363000966196, 78.11905833983452], [16.788327000965168, 78.11900733983454], [16.788298000967643, 78.11896300650253], [16.78827394031797, 78.11892046104845], [16.788248485788063, 78.11887137013917], [16.7882220009641, 78.1188280065026], [16.788186000973752, 78.11877533983848], [16.78816400096505, 78.11873967317254], [16.788141334303006, 78.1186946731724], [16.788125334315215, 78.11864200650031], [16.788122593580024, 78.118597043539], [16.788121852844185, 78.11856074724561], [16.788121667661034, 78.11851000650229], [16.78812000099103, 78.1184633398323], [16.788110000991026, 78.11842000650232], [16.788082334303674, 78.11836967316658], [16.78805200096999, 78.11832600650263], [16.78802033430656, 78.11828033983666], [16.787995000990954, 78.11824167317236], [16.78797100097227, 78.11820433983665], [16.787938334320913, 78.11815000650238], [16.78792583427194, 78.11810333983777], [16.787915834303273, 78.11806600650556], [16.787909334317707, 78.11801933983644], [16.78790583431573, 78.11798583983747], [16.7879033343208, 78.11795233983845], [16.78790416765691, 78.11790695094747], [16.78790816765346, 78.11785700650549], [16.787907500986915, 78.11781833983757], [16.787906667660888, 78.11777000650251], [16.78790666766078, 78.11773133983853], [16.78791266767067, 78.11769167317256], [16.787920667669713, 78.11765367317258], [16.78793333433513, 78.1175988953926], [16.787938334335227, 78.1175555620593], [16.787940556555743, 78.11751630280149], [16.787942667658296, 78.1174686731706], [16.787944667659847, 78.11743133983462], [16.787947084326955, 78.11739208983262], [16.787948000987768, 78.11734900650063], [16.787946667660886, 78.11731167317262], [16.78794500099088, 78.11726333983265], [16.787953334320886, 78.11721500650263], [16.7879766676609, 78.11717000650265], [16.78800833432092, 78.1171266731727], [16.788038334320927, 78.11708167317269], [16.788063334320942, 78.11703667317272], [16.788070001015267, 78.11699167317288], [16.7880753343357, 78.1169556731728], [16.788076667660945, 78.11690167317273], [16.7880690009881, 78.11685000650077], [16.788064584322214, 78.11680583983778], [16.788063167653725, 78.11676500649983], [16.788062334321708, 78.11672333983486], [16.788057500983605, 78.11666917316784], [16.788045334315306, 78.11661500650484], [16.788036667652033, 78.11657200650086], [16.788028334322025, 78.11652867316889], [16.788026667660898, 78.11652000650284]]}, "properties": {"i": 1, "n_traces": 399, "length": 364.02}}], "tiles": [{"filepaths": {"abslog": "../../static/radargrams/dronbreen/20250326/DAT_0051_A1_1/tiles/abslog/tile_00000_00000.webp", "classic": "../../static/radargrams/dronbreen/20250326/DAT_0051_A1_1/tiles/classic/tile_00000_00000.webp"}, "minx": 0, "maxx": 425, "miny": 0, "maxy": 880}], "xscale": 1.0, "n_total_submissions": 10, "n_required_submission": 9, "is_finished": true, "n_submitted_by_user": 0}</script>
+    <title>Digitizing "dronbreen-20250326-DAT_0051_A1_1" - The Svalbard radar interpretation experiment</title>
+
+</head>
+<body>
+	
+    <div class="header">
+        <a class="home-link" href="../../" id="home-button">Home</a>
+        <h1 class="header-title">The Svalbard radar interpretation experiment</h1>
+
+        <a href="../../howto/" class="index-instructions-link">Please read the instructions before starting!</a>
+    </div>
+    <h1>Digitizing "dronbreen-20250326-DAT_0051_A1_1"</h1>
+    <div class="digitize-widgets-container">
+        <div class="digitize-widgets-item" style="max-width: 80 vw;flex: 1 1 auto;">
+            <div style="display: flex; flex-wrap: wrap; flex-direction: rows; width: 100%;">
+                <div class="digitize-widget-card" style="min-width: 50%;">
+                    <h3 style="margin-top: 5px;">Load / save</h3>
+                    <button id="save-button" class="button">Save progress</button>
+                    <p>Load data: </p>
+                    <input type="file" id="load-button" accept=".json,application/json" style="max-width: 99%;">
+
+                </div>
+                <div class="digitize-widget-card">
+                    <h3 style="margin-top: 5px; margin-bottom: 5px;">Difficulty rating</h2>
+                    <form class="digitize-difficulty" id="digitize-difficulty-form">
+                        <p>How difficult was this radargram to interpret?</p>
+                        <label>
+                            <input type="radio" name="digitize-difficulty-choice" value="easy">
+                            Easy
+                        </label><br>
+                        <label>
+                            <input type="radio" name="digitize-difficulty-choice" value="medium">
+                            Medium
+                        </label><br>
+                        <label>
+                            <input type="radio" name="digitize-difficulty-choice" value="hard">
+                            Hard
+                        </label><br>
+                    </form>
+                </div>
+            </div>
+            <div class="digitize-widget-card" style="width: 100%;" id="response-text-div">
+                <h3 style="margin-top: 5px;">Message box</h3>
+                <p id="response-text"></p>
+            </div>
+        </div>
+        <!-- <button id="load-button">Load data</button> -->
+        <div class="digitize-widget-card">
+            <table>
+                <tr><th>Antenna</th><td>25 MHz RTA=11</td></tr>
+                <tr><th>Width (traces)</th><td>425</td></tr>
+                <tr><th>Height (samples)</th><td>880</td></tr>
+                <tr><th>Track length</th><td>0.4 km</td></tr>
+                <tr><th>Max TWT</th><td>1848.7 ns</td></tr>
+                <tr><th>Max depth</th><td>155.29 m</td></tr>
+                <tr><th>Vertical resolution</th><td>0.177 m</td></tr>
+                <tr><th>Horizontal resolution</th><td>0.2 s</td></tr>
+                <tr><th>Average speed</th><td>4.64 m/s</td> </tr>
+            </table>
+        </div>
+
+        <div class="digitize-widget-card" style="min-height: 300px; max-width: 80vw; position: relative;">
+            <div id="overview-map"></div>
+            <p style="position: absolute; z-index: 1000; user-select: none; -webkit-user-select: none; pointer-events: none; font-size: 10pt; top: 5px; right: 15px;">Note: Map may be outdated.</p>
+        </div>
+
+    </div>
+
+    <div class="digitize-widgets-container">
+        <div class="digitize-widgets-item">
+        <!--
+            <div class="digitize-display-options-container" style="width: 100%;">
+        -->
+            <div class="digitize-widget-card" style="max-width: 150px;">
+                <p style="margin-top: 0px;">GPR display options</p>
+                <button id="display-abslog" class="button" style="margin-bottom: 5px;">Absolute</button>
+                <button id="display-classic" class="button">Classic</button>
+            </div>
+        </div>
+        <!--
+        </div>
+        -->
+        <div class="digitize-widget-card">
+            <form id="interp-class-select" style="width: 100%;"></form>
+        </div>
+        <div class="digitize-widget-card">
+            <form id="comment-form" onSubmit="return false;" style="width: 100%; display: flex; flex-direction: column;">
+                <label for="comment">Comment (registered when submitted)</label>
+                <textarea id="user-comment" name="comment" rows=6></textarea>
+            </form>
+        </div>
+    </div>
+
+    <div class="digitize-widget-card">
+        <div id="map"></div>
+    </div>
+
+    <script src="../../static/plugins/node_modules/leaflet/dist/leaflet.js"></script>
+    <script src="../../static/plugins/node_modules/leaflet-draw/dist/leaflet.draw.js"></script>
+    <script src="../../static/plugins/node_modules/leaflet-polylinedecorator/dist/leaflet.polylineDecorator.js"></script>
+    <script src="../../static/digitize.js"></script>
+
+</body>
